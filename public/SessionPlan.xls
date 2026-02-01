@@ -1,0 +1,543 @@
+<div>
+	<table cellspacing="1" cellpadding="6" rules="all" border="1" id="ctl00_ContentPlaceHolder1_GridView3">
+		<tr>
+			<th scope="col" style="background-color:#507CD1;">S.No</th><th scope="col" style="background-color:#507CD1;">Topic</th><th scope="col" style="background-color:#507CD1;">SubTopic</th><th scope="col" style="background-color:#507CD1;">Methodology</th><th scope="col" style="background-color:#507CD1;">Hours</th>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl02_sno">1</span>
+                                        </td><td style="background-color:#EFF3FB;">Verbal and Written Communication</td><td style="background-color:#EFF3FB;">Basics and Importance</td><td style="background-color:#EFF3FB;">Lecture, Discussion, PPT</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl03_sno">2</span>
+                                        </td><td>Speaking</td><td>Greetings and Introductions</td><td>Lecture, Discussion, PPT</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl04_sno">3</span>
+                                        </td><td style="background-color:#EFF3FB;">Speaking</td><td style="background-color:#EFF3FB;">Pronunciation, Vocabulary</td><td style="background-color:#EFF3FB;">Lecture, Discussion, PPT</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl05_sno">4</span>
+                                        </td><td>Speaking</td><td>Speaking with Confidence; Body Language and Paralanguage</td><td>Lecture, Discussion, PPT</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl06_sno">5</span>
+                                        </td><td style="background-color:#EFF3FB;">Speaking</td><td style="background-color:#EFF3FB;">Presentation Skills/Public Speaking</td><td style="background-color:#EFF3FB;">Lecture, Discussion, PPT</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl07_sno">6</span>
+                                        </td><td>Speaking</td><td>Verbal Communication - Practice; Just a Minute sessions</td><td>Lecture, Discussion, PPT</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl08_sno">7</span>
+                                        </td><td style="background-color:#EFF3FB;">Self-Presentation</td><td style="background-color:#EFF3FB;">Making a Great First Impression, Excelling at Interviews, Group Discussion</td><td style="background-color:#EFF3FB;">Lecture, Discussion, PPT</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl09_sno">8</span>
+                                        </td><td>Self-Presentation</td><td>Write for a Purpose, Effective Notes, Emails, Resumes (Diff b/w Resume, CV, Bio data) and Reports, Effective Summary</td><td>Lecture, Discussion, PPT</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl10_sno">9</span>
+                                        </td><td style="background-color:#EFF3FB;">Self-Presentation</td><td style="background-color:#EFF3FB;">Write for a Purpose, Effective Notes, Emails, Resumes (Diff b/w Resume, CV, Bio data) and Reports, Effective Summary</td><td style="background-color:#EFF3FB;">Lecture, Discussion, PPT</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl11_sno">10</span>
+                                        </td><td>Speaking</td><td>(On the Telephone, Making Requests, Buyer Seller Interactions Saying No or Refusing Politely, Workplace Conversations, Presenting and Seeking Opinions)</td><td>Lecture, Discussion, PPT</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl12_sno">11</span>
+                                        </td><td style="background-color:#EFF3FB;">Job Readiness</td><td style="background-color:#EFF3FB;">How to Prepare for Job Interview - Gaining Confidence</td><td style="background-color:#EFF3FB;">Lecture, Discussion, PPT</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl13_sno">12</span>
+                                        </td><td>Job Readiness</td><td>Resume Writing</td><td>Lecture, Discussion, PPT</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl14_sno">13</span>
+                                        </td><td style="background-color:#EFF3FB;">Job Readiness</td><td style="background-color:#EFF3FB;">Know about the Organization, its operations - how to prepare for it</td><td style="background-color:#EFF3FB;">Lecture, Discussion, PPT</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl15_sno">14</span>
+                                        </td><td>Job Readiness</td><td>Questioning Skills, Asking right questions</td><td>Lecture, Discussion, PPT</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl16_sno">15</span>
+                                        </td><td style="background-color:#EFF3FB;">Job Readiness</td><td style="background-color:#EFF3FB;">Giving and Receiving Feedback</td><td style="background-color:#EFF3FB;">Lecture, Discussion, PPT</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl17_sno">16</span>
+                                        </td><td>Job Readiness</td><td>Virtual Interviews; Virtual Meetings Etiquette</td><td>Lecture, Discussion, PPT</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl18_sno">17</span>
+                                        </td><td style="background-color:#EFF3FB;">Job Readiness</td><td style="background-color:#EFF3FB;">Mock Interview</td><td style="background-color:#EFF3FB;">Lecture, Discussion, PPT</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl19_sno">18</span>
+                                        </td><td>Job Readiness</td><td>Cultural Diversity</td><td>Lecture, Discussion, PPT</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl20_sno">19</span>
+                                        </td><td style="background-color:#EFF3FB;">Job Readiness</td><td style="background-color:#EFF3FB;">Work Etiquette; do’s and don’ts</td><td style="background-color:#EFF3FB;">Lecture, Discussion, PPT</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl21_sno">20</span>
+                                        </td><td>Job Readiness</td><td>Taking ownership</td><td>Lecture, Discussion, PPT</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl22_sno">21</span>
+                                        </td><td style="background-color:#EFF3FB;">Interpersonal Skills</td><td style="background-color:#EFF3FB;">Time and task management</td><td style="background-color:#EFF3FB;">Lecture, Discussion, PPT</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl23_sno">22</span>
+                                        </td><td>Interpersonal Skills</td><td>SMART Goal or any other framework on goals setting</td><td>Lecture, Discussion, PPT</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl24_sno">23</span>
+                                        </td><td style="background-color:#EFF3FB;">Interpersonal Skills</td><td style="background-color:#EFF3FB;">Result Orientation: (Introduction, Plan Tasks to Achieve Goals)</td><td style="background-color:#EFF3FB;">Lecture, Discussion, PPT</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl25_sno">24</span>
+                                        </td><td>Interpersonal Skills</td><td>Self-Awareness</td><td>Lecture, Discussion, PPT</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl26_sno">25</span>
+                                        </td><td style="background-color:#EFF3FB;">Interpersonal Skills</td><td style="background-color:#EFF3FB;">Values and Beliefs: Make Ethical Decisions</td><td style="background-color:#EFF3FB;">Lecture, Discussion, PPT</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl27_sno">26</span>
+                                        </td><td>Interpersonal Skills</td><td>Emotional Intelligence (Stress management)</td><td>Lecture, Discussion, PPT</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl28_sno">27</span>
+                                        </td><td style="background-color:#EFF3FB;">Interpersonal Skills</td><td style="background-color:#EFF3FB;">Responding to Change: Understand and Adjust to Change</td><td style="background-color:#EFF3FB;">Lecture, Discussion, PPT</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl29_sno">28</span>
+                                        </td><td>Interpersonal Skills</td><td>Working in a virtual environment/remote working; ethics and dos and donts</td><td>Lecture, Discussion, PPT</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl30_sno">29</span>
+                                        </td><td style="background-color:#EFF3FB;">Interpersonal Skills</td><td style="background-color:#EFF3FB;">Adopting safety practices: (Basic First Aid, Health, Environment, and Safety Awareness)</td><td style="background-color:#EFF3FB;">Lecture, Discussion, PPT</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl31_sno">30</span>
+                                        </td><td>Final Assessment</td><td>Final Assessment</td><td>Final Assessment</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl32_sno">31</span>
+                                        </td><td style="background-color:#EFF3FB;">Python Foundation</td><td style="background-color:#EFF3FB;">Python introduction</td><td style="background-color:#EFF3FB;">Lecture, Discussion</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl33_sno">32</span>
+                                        </td><td>Python Foundation</td><td>Installing Anaconda, Variables and Constants, Datatypes</td><td>Lecture, Discussion, Hands on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl34_sno">33</span>
+                                        </td><td style="background-color:#EFF3FB;">Python Foundation</td><td style="background-color:#EFF3FB;">Array implementation, File Methods</td><td style="background-color:#EFF3FB;">Lecture, Discussion, Hands on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl35_sno">34</span>
+                                        </td><td>Python Foundation</td><td>Keywords and Identifiers </td><td>Lecture, Discussion, Hands on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl36_sno">35</span>
+                                        </td><td style="background-color:#EFF3FB;">Python Foundation</td><td style="background-color:#EFF3FB;">Control Structures and Loops </td><td style="background-color:#EFF3FB;">Lecture, Discussion, Hands on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl37_sno">36</span>
+                                        </td><td>Python Foundation</td><td>List, Tuples and its operations</td><td>Lecture, Discussion, Hands on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl38_sno">37</span>
+                                        </td><td style="background-color:#EFF3FB;">Python Foundation</td><td style="background-color:#EFF3FB;">Sets and its operations</td><td style="background-color:#EFF3FB;">Lecture, Discussion, Hands on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl39_sno">38</span>
+                                        </td><td>Python Foundation</td><td>Dictionaries and its operations</td><td>Lecture, Discussion, Hands on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl40_sno">39</span>
+                                        </td><td style="background-color:#EFF3FB;">Python Foundation</td><td style="background-color:#EFF3FB;">String and String manipulation functions </td><td style="background-color:#EFF3FB;">Lecture, Discussion, Hands on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl41_sno">40</span>
+                                        </td><td>Python Foundation</td><td>Global, Local variables</td><td>Lecture, Discussion, Hands on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl42_sno">41</span>
+                                        </td><td style="background-color:#EFF3FB;">Python Foundation</td><td style="background-color:#EFF3FB;">Non local variable</td><td style="background-color:#EFF3FB;">Lecture, Discussion, Hands on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl43_sno">42</span>
+                                        </td><td>Python Foundation</td><td>Global Keywords and Namespaces </td><td>Lecture, Discussion, Hands on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl44_sno">43</span>
+                                        </td><td style="background-color:#EFF3FB;">Python Foundation</td><td style="background-color:#EFF3FB;">Classes and Objects</td><td style="background-color:#EFF3FB;">Lecture, Discussion, Hands on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl45_sno">44</span>
+                                        </td><td>Python Foundation</td><td>Inheritance and its types </td><td>Lecture, Discussion, Hands on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl46_sno">45</span>
+                                        </td><td style="background-color:#EFF3FB;">Python Foundation</td><td style="background-color:#EFF3FB;">Multiple Inheritance</td><td style="background-color:#EFF3FB;">Lecture, Discussion, Hands on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl47_sno">46</span>
+                                        </td><td>Python Foundation</td><td>Function Overloading</td><td>Lecture, Discussion, Hands on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl48_sno">47</span>
+                                        </td><td style="background-color:#EFF3FB;">Python Foundation</td><td style="background-color:#EFF3FB;">Operator Overloading</td><td style="background-color:#EFF3FB;">Lecture, Discussion, Hands on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl49_sno">48</span>
+                                        </td><td>Python Foundation</td><td>Input  Import operations</td><td>Lecture, Discussion, Hands on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl50_sno">49</span>
+                                        </td><td style="background-color:#EFF3FB;">Python Foundation</td><td style="background-color:#EFF3FB;">Output Import operations</td><td style="background-color:#EFF3FB;">Lecture, Discussion, Hands on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl51_sno">50</span>
+                                        </td><td>Python Foundation</td><td>Read  operations in file </td><td>Lecture, Discussion, Hands on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl52_sno">51</span>
+                                        </td><td style="background-color:#EFF3FB;">Python Foundation</td><td style="background-color:#EFF3FB;">Write operations in file </td><td style="background-color:#EFF3FB;">Lecture, Discussion, Hands on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl53_sno">52</span>
+                                        </td><td>Python Foundation</td><td>Shallow copy</td><td>Lecture, Discussion, Hands on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl54_sno">53</span>
+                                        </td><td style="background-color:#EFF3FB;">Python Foundation</td><td style="background-color:#EFF3FB;">Deep copy</td><td style="background-color:#EFF3FB;">Lecture, Discussion, Hands on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl55_sno">54</span>
+                                        </td><td>Stage -1 Revision</td><td>Stage -1 Revision</td><td>Stage -1 Revision</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl56_sno">55</span>
+                                        </td><td style="background-color:#EFF3FB;">Formative Assessment-1 &amp; Evaluation</td><td style="background-color:#EFF3FB;">Formative Assessment-1 &amp; Evaluation</td><td style="background-color:#EFF3FB;">Formative Assessment-1 &amp; Evaluation</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl57_sno">56</span>
+                                        </td><td>Python Foundation (Cont)</td><td>Iterators</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl58_sno">57</span>
+                                        </td><td style="background-color:#EFF3FB;">Python Foundation (Cont)</td><td style="background-color:#EFF3FB;">Generators </td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl59_sno">58</span>
+                                        </td><td>Python Foundation (Cont)</td><td>Decorators</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl60_sno">59</span>
+                                        </td><td style="background-color:#EFF3FB;">Python Foundation (Cont)</td><td style="background-color:#EFF3FB;">Recursion</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl61_sno">60</span>
+                                        </td><td>Python Foundation (Cont)</td><td>Lamda functions</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl62_sno">61</span>
+                                        </td><td style="background-color:#EFF3FB;">Python Foundation (Cont)</td><td style="background-color:#EFF3FB;">Sending Email using SMTP</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl63_sno">62</span>
+                                        </td><td>Python Foundation (Cont)</td><td>Network Programming- Sockets</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl64_sno">63</span>
+                                        </td><td style="background-color:#EFF3FB;">Python Foundation (Cont)</td><td style="background-color:#EFF3FB;">Server Socket Methods</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl65_sno">64</span>
+                                        </td><td>Python Foundation (Cont)</td><td>Regular expression </td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl66_sno">65</span>
+                                        </td><td style="background-color:#EFF3FB;">Python Foundation (Cont)</td><td style="background-color:#EFF3FB;">Errors and Exceptions</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl67_sno">66</span>
+                                        </td><td>Python Foundation (Cont)</td><td>Try, Except and Finally</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl68_sno">67</span>
+                                        </td><td style="background-color:#EFF3FB;">Python Foundation (Cont)</td><td style="background-color:#EFF3FB;">User Defined Exceptions </td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl69_sno">68</span>
+                                        </td><td>GUI Development in Python</td><td>Introduction to GUI Programming</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl70_sno">69</span>
+                                        </td><td style="background-color:#EFF3FB;">GUI Development in Python</td><td style="background-color:#EFF3FB;">GUI Programming,Installing Pycharm</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl71_sno">70</span>
+                                        </td><td>GUI Development in Python</td><td>Introduction to GUI Programming- Working on Pycharm</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl72_sno">71</span>
+                                        </td><td style="background-color:#EFF3FB;">GUI Development in Python</td><td style="background-color:#EFF3FB;">Introduction to Tkinter</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl73_sno">72</span>
+                                        </td><td>GUI Development in Python</td><td>Tkinter,Making the first window</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl74_sno">73</span>
+                                        </td><td style="background-color:#EFF3FB;">GUI Development in Python</td><td style="background-color:#EFF3FB;">Introduction to Tkinter-Titles and Icons</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl75_sno">74</span>
+                                        </td><td>GUI Development in Python</td><td>Layouts in Tkinter-Introduction to Layouts</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl76_sno">75</span>
+                                        </td><td style="background-color:#EFF3FB;">GUI Development in Python</td><td style="background-color:#EFF3FB;">Introduction to Widgets in layouts,Grid layout</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl77_sno">76</span>
+                                        </td><td>GUI Development in Python</td><td>Integration using GUI-Designing User Interface</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl78_sno">77</span>
+                                        </td><td style="background-color:#EFF3FB;">GUI Development in Python</td><td style="background-color:#EFF3FB;">Events</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl79_sno">78</span>
+                                        </td><td>GUI Development in Python</td><td>Functions and Layouts</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl80_sno">79</span>
+                                        </td><td style="background-color:#EFF3FB;">Stage -2 Revision</td><td style="background-color:#EFF3FB;">Stage -2 Revision</td><td style="background-color:#EFF3FB;">Stage -2 Revision</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl81_sno">80</span>
+                                        </td><td>Formative Assessment-2 &amp; Evaluation</td><td>Formative Assessment-2 &amp; Evaluation</td><td>Formative Assessment-2 &amp; Evaluation</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl82_sno">81</span>
+                                        </td><td style="background-color:#EFF3FB;">GUI Development in Python(cont)</td><td style="background-color:#EFF3FB;">what Tkinter is and its importance in Python GUI programming</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl83_sno">82</span>
+                                        </td><td>GUI Development in Python(cont)</td><td>hierarchy of widgets and how they are organized</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl84_sno">83</span>
+                                        </td><td style="background-color:#EFF3FB;">GUI Development in Python(cont)</td><td style="background-color:#EFF3FB;">main components of a Tkinter application: root window, frames, and widgets</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl85_sno">84</span>
+                                        </td><td>GUI Development in Python(cont)</td><td>Widgets using GUI-Drop Down Menus</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl86_sno">85</span>
+                                        </td><td style="background-color:#EFF3FB;">GUI Development in Python(cont)</td><td style="background-color:#EFF3FB;">ToolBar</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl87_sno">86</span>
+                                        </td><td>GUI Development in Python(cont)</td><td>Scale Widget</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl88_sno">87</span>
+                                        </td><td style="background-color:#EFF3FB;">GUI Development in Python(cont)</td><td style="background-color:#EFF3FB;">SpinBox Widget</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl89_sno">88</span>
+                                        </td><td>GUI Development in Python(cont)</td><td>MessageBox</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl90_sno">89</span>
+                                        </td><td style="background-color:#EFF3FB;">GUI Development in Python(cont)</td><td style="background-color:#EFF3FB;">Graphics and Shapes-Line Graphics</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl91_sno">90</span>
+                                        </td><td>GUI Development in Python(cont)</td><td>Graphics and Shapes-Box</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl92_sno">91</span>
+                                        </td><td style="background-color:#EFF3FB;">GUI Development in Python(cont)</td><td style="background-color:#EFF3FB;">Graphics and Shapes-Canvas</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl93_sno">92</span>
+                                        </td><td>GUI Development in Python(cont)</td><td>Graphics and Shapes-Images in GUI</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl94_sno">93</span>
+                                        </td><td style="background-color:#EFF3FB;">GUI Development in Python(cont)</td><td style="background-color:#EFF3FB;">Working with advanced widgets Listbox</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl95_sno">94</span>
+                                        </td><td>GUI Development in Python(cont)</td><td>Working with advanced widgets Combobox</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl96_sno">95</span>
+                                        </td><td style="background-color:#EFF3FB;">GUI Development in Python(cont)</td><td style="background-color:#EFF3FB;">Working with advanced widgetsTreeview</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl97_sno">96</span>
+                                        </td><td>Web Development in Python</td><td>Introduction to Web Development-Introduction to Tool and Technique</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl98_sno">97</span>
+                                        </td><td style="background-color:#EFF3FB;">Web Development in Python</td><td style="background-color:#EFF3FB;">Introduction to Web Development-Development Setup</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl99_sno">98</span>
+                                        </td><td>Web Development in Python</td><td>Installation of Django for Windows</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl100_sno">99</span>
+                                        </td><td style="background-color:#EFF3FB;">Web Development in Python</td><td style="background-color:#EFF3FB;">Django-New Project in Django,Basics of creating app</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl101_sno">100</span>
+                                        </td><td>Web Development in Python</td><td>Project Files,Admin Page,Django Shell</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl102_sno">101</span>
+                                        </td><td style="background-color:#EFF3FB;">Web Development in Python</td><td style="background-color:#EFF3FB;">Django Components-Models in Django</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl103_sno">102</span>
+                                        </td><td>Web Development in Python</td><td>URLS and View Functions,Models with Views</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl104_sno">103</span>
+                                        </td><td style="background-color:#EFF3FB;">Web Development in Python</td><td style="background-color:#EFF3FB;">Templates Basics,Passing data to templates</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl105_sno">104</span>
+                                        </td><td>Stage -3 Revision</td><td>Stage -3 Revision</td><td>Stage -3 Revision</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl106_sno">105</span>
+                                        </td><td style="background-color:#EFF3FB;">Formative Assessment-3 &amp; Evaluation</td><td style="background-color:#EFF3FB;">Formative Assessment-3 &amp; Evaluation</td><td style="background-color:#EFF3FB;">Formative Assessment-3 &amp; Evaluation</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl107_sno">106</span>
+                                        </td><td>Web Development in Python(cont)</td><td>Flask-Web Framework &amp; Flask</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl108_sno">107</span>
+                                        </td><td style="background-color:#EFF3FB;">Web Development in Python(cont)</td><td style="background-color:#EFF3FB;">WSGI &amp; Werkzeug,Jinja2,Environment</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl109_sno">108</span>
+                                        </td><td>Web Development in Python(cont)</td><td>Components of Flask-Application,Routing</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl110_sno">109</span>
+                                        </td><td style="background-color:#EFF3FB;">Web Development in Python(cont)</td><td style="background-color:#EFF3FB;">Variable Rules,URL Building,HTTP methods,Templates,Static Files</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl111_sno">110</span>
+                                        </td><td>Web Development in Python(cont)</td><td>Server programming using Flask-Request Object,Sending Form Data to Template,Cookies,Sessions</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl112_sno">111</span>
+                                        </td><td style="background-color:#EFF3FB;">Web Development in Python(cont)</td><td style="background-color:#EFF3FB;">Server programming using Flask-Redirect &amp; Errors,Message Flashing,File Uploading</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl113_sno">112</span>
+                                        </td><td>Web Development in Python(cont)</td><td>Introduction to Database Management-Introduction to Database management system</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl114_sno">113</span>
+                                        </td><td style="background-color:#EFF3FB;">Web Development in Python(cont)</td><td style="background-color:#EFF3FB;">Introduction to Database Management-MySQL Basics</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl115_sno">114</span>
+                                        </td><td>Web Development in Python(cont)</td><td>Introduction to Database Management-MySQL Basics</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl116_sno">115</span>
+                                        </td><td style="background-color:#EFF3FB;">Web Development in Python(cont)</td><td style="background-color:#EFF3FB;">Interaction with Database-Python interaction with Database,Connecting to MySQL </td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl117_sno">116</span>
+                                        </td><td>Web Development in Python(cont)</td><td>Interaction with Database-Working with MySQL,Data Manipulation opertions</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl118_sno">117</span>
+                                        </td><td style="background-color:#EFF3FB;">Web Development in Python(cont)</td><td style="background-color:#EFF3FB;">Interaction with Database-Retrieving records</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl119_sno">118</span>
+                                        </td><td>Web Development in Python(cont)</td><td>Introduction to API-Defining Interface,Defining API</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl120_sno">119</span>
+                                        </td><td style="background-color:#EFF3FB;">Web Development in Python(cont)</td><td style="background-color:#EFF3FB;">Introduction to API-Remote APIs,How the web works</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl121_sno">120</span>
+                                        </td><td>Web Development in Python(cont)</td><td>More on APIs-API Online,API from command line</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl122_sno">121</span>
+                                        </td><td style="background-color:#EFF3FB;">Web Development in Python(cont)</td><td style="background-color:#EFF3FB;">API on Action-Knowing API limits</td><td style="background-color:#EFF3FB;">Lecture,Demo&amp;Hands-on</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl123_sno">122</span>
+                                        </td><td>Web Development in Python(cont)</td><td>API on Action-JavaScript Single Page Application</td><td>Lecture,Demo&amp;Hands-on</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl124_sno">123</span>
+                                        </td><td style="background-color:#EFF3FB;">Stage -4 Revision</td><td style="background-color:#EFF3FB;">Stage -4 Revision</td><td style="background-color:#EFF3FB;">Stage -4 Revision</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl125_sno">124</span>
+                                        </td><td>Formative Assessment-4 &amp; Evaluation</td><td>Formative Assessment-4 &amp; Evaluation</td><td>Formative Assessment-4 &amp; Evaluation</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl126_sno">125</span>
+                                        </td><td style="background-color:#EFF3FB;">Stage 1 - Final Revision </td><td style="background-color:#EFF3FB;">Stage 1 - Final Revision </td><td style="background-color:#EFF3FB;">Stage 1 - Final Revision </td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl127_sno">126</span>
+                                        </td><td>Stage 2 - Final Revision</td><td>Stage 2 - Final Revision</td><td>Stage 2 - Final Revision</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl128_sno">127</span>
+                                        </td><td style="background-color:#EFF3FB;">Stage 3 - Final Revision</td><td style="background-color:#EFF3FB;">Stage 3 - Final Revision</td><td style="background-color:#EFF3FB;">Stage 3 - Final Revision</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl129_sno">128</span>
+                                        </td><td>Stage 4 - Final Revision</td><td>Stage 4 - Final Revision</td><td>Stage 4 - Final Revision</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl130_sno">129</span>
+                                        </td><td style="background-color:#EFF3FB;">Introduction to GenAI and Tools for Text Operations</td><td style="background-color:#EFF3FB;">Overview of GenAI, Introduction to GPT-4, Open Source Tools, AI in text operations</td><td style="background-color:#EFF3FB;">Live demo using GPT-4</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl131_sno">130</span>
+                                        </td><td>Prompt Engineering and Comparative Summary of GenAI Tools</td><td>Basics of prompt engineering, Techniques for optimizing prompts, Compare GPT-4, GPT-3.5, Llama 2, Llama 3.1, Use Cases and Tool Selection</td><td>Interactive Q&amp;A session and Tool selection discussion</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl132_sno">131</span>
+                                        </td><td style="background-color:#EFF3FB;">Effective Use of GenAI Tools for TextOperations</td><td style="background-color:#EFF3FB;">Text Summarization and Generation, Code Generation and Transformation, Working with PDFs, Mail Drafting and Social Media Management</td><td style="background-color:#EFF3FB;">Hands-on group activity using GPT-4 and opensource tools  and share results with the class</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl133_sno">132</span>
+                                        </td><td>Hands-On Workshop and Application</td><td>Workshop on setting up and fine-tuning opensource models, Integrating GenAI into workflows, Challengesin AI deployment</td><td>Group projects and Presentation of approach and outcomes</td><td>60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center" style="background-color:#EFF3FB;">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl134_sno">133</span>
+                                        </td><td style="background-color:#EFF3FB;">Advanced Tools, Future Trends, and Wrap-Up</td><td style="background-color:#EFF3FB;">Overview of emerging GenAI tools, Ethical considerations, Future trends in AI</td><td style="background-color:#EFF3FB;">Reflection on learnings and Final Q&amp;A session</td><td style="background-color:#EFF3FB;">60</td>
+		</tr><tr style="background-color:White;">
+			<td align="center">
+                                            <span id="ctl00_ContentPlaceHolder1_GridView3_ctl135_sno">134</span>
+                                        </td><td>Summative Assessment</td><td>Summative Assessment</td><td>Summative Assessment</td><td>120</td>
+		</tr>
+	</table>
+</div>
