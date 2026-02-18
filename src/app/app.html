@@ -1,43 +1,21 @@
 <app-header />
 <main>
   <ul id="users">
-    <li>
-      <app-user
-        [user]="selectedUsers[0]"
-        (select) ="onSelectUser($event)"
-      />
-    </li>
-    <li>
-      <app-user
-        [user]="selectedUsers[1]"
-        (select) ="onSelectUser($event)"
-      />
-    </li>
-    <li>
-      <app-user
-        [user]="selectedUsers[2]"
-        (select) = "onSelectUser($event)"
-      />
-    </li>
-    <li>
-      <app-user
-        [user]="selectedUsers[3]"
-        (select) ="onSelectUser($event)"
-      />
-    </li>
-    <li>
-      <app-user
-        [user]="selectedUsers[4]"
-        (select) ="onSelectUser($event)"
-      />
-    </li>
-    <li>
-      <app-user
-        [user]="selectedUsers[5]"
-        (select) ="onSelectUser($event)"
-      />
-    </li>
+    @for(user of selectedUsers; track user.id){
+      <li>
+        <app-user
+          [user]="user"
+          (select) ="onSelectUser($event)"
+          [selected]="user.id === selectedUserId"
+        />
+      </li>
+    }
   </ul>
 
-  <app-task [name]="selectedUser?.name || ''" />
+  <!-- <app-justimage [myImage]="selectedUser" (clickImage)="onImageclick($event)" /> -->
+   @if(selectedUser){
+     <app-task [userId]="selectedUser.id" [name]="selectedUser.name" />
+   }@else {
+    <p>Select user to see content</p>
+   }
 </main>

@@ -1,0 +1,8 @@
+<article>
+  <h2>{{renderTask.title}}</h2>
+  <time>{{ renderTask.dueDate }}</time>
+  <p>{{renderTask.summary}}</p>
+  <p class="actions">
+    <button (click)="onCompleteTask()">Complete</button>
+  </p>
+</article>
